@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>环节一｜情境导入</title>
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="app">
+    <div class="shell">
+        <header class="topbar">
+            <div class="brand">
+                <div class="logo">护</div>
+                <div>
+                    <h1>环节一｜情境导入</h1>
+                    <div class="sub">让学生进入张奶奶家庭真实任务</div>
+                </div>
+            </div>
+            <div class="actions">
+                <span class="pill">正式比赛使用</span>
+                <span class="pill" id="clock"></span>
+                <button class="btn red" onclick="resetAll()">清空演示数据</button>
+            </div>
+        </header>
+
+        <nav class="nav">
+            <a href="../index.html">总控首页</a>
+            <a class="active" href="../pages/01_context.html">情境导入</a>
+            <a href="../pages/02_data.html">数据研判</a>
+            <a href="../pages/03_plan.html">方案研学</a>
+            <a href="../pages/04_round1.html">首次入户</a>
+            <a href="../pages/05_coach.html">示范纠偏</a>
+            <a href="../pages/06_round2.html">二次演练</a>
+            <a href="../pages/07_eval_basis.html">评价依据</a>
+            <a href="../pages/08_growth.html">学习增值</a>
+            <a href="../pages/09_task.html">学生任务单</a>
+            <a href="../pages/10_script.html">教师串词</a>
+        </nav>
+
+        <main class="main">
+            <section class="side-right">
+                <section class="card">
+                    <div class="card-head">
+                        <div>
+                            <h2 class="card-title">真实情境导入</h2>
+                            <div class="card-desc">先让学生进入张奶奶家庭情境，明确今天不是单纯护理操作，而是家庭延续照护任务。</div>
+                        </div>
+                        <button class="btn primary" onclick="mark('pre');reveal('task')">发布今日任务</button>
+                    </div>
+                    <div class="card-body">
+                        <div class="quote red">
+                            <b>情境事件</b><br>
+                            张奶奶为中度认知症老人，出院回家后夜间出现离床、迷失、走失风险；女儿连续照护，身心接近崩溃。
+                        </div>
+                        <div id="task" class="reveal">
+                            <div style="height:18px"></div>
+                            <h2 class="hero-title">今日任务：制定第1周社区延续照护随访与家属心理赋能方案</h2>
+                            <p class="hero-sub">方案必须同时回应老人夜间安全风险和家属照护倦怠，最终要能在张奶奶家庭真正执行。</p>
+                        </div>
+                        <div class="footer">
+                            <span></span>
+                            <a class="btn dark" href="02_data.html">进入数据研判</a>
+                        </div>
+                    </div>
+                </section>
+
+                <aside class="card">
+                    <div class="card-head">
+                        <div>
+                            <h2 class="card-title">教师提示</h2>
+                            <div class="card-desc">用于课堂语言。</div>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="console">
+                            同学们，老人病历出院了，但我们的专业照护不能断。今天我们要做的不是一张漂亮表格，而是一份家属愿意接受、家庭能够执行、老人风险真正下降的延续照护方案。
+                        </div>
+                    </div>
+                </aside>
+            </section>
+        </main>
+    </div>
+</div>
+
+<div class="toast"></div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

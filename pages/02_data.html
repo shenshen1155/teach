@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>环节二｜数据研判</title>
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="app">
+    <div class="shell">
+        <header class="topbar">
+            <div class="brand">
+                <div class="logo">护</div>
+                <div>
+                    <h1>环节二｜数据研判</h1>
+                    <div class="sub">用数据发现老人风险与家属压力</div>
+                </div>
+            </div>
+            <div class="actions">
+                <span class="pill">正式比赛使用</span>
+                <span class="pill" id="clock"></span>
+                <button class="btn red" onclick="resetAll()">清空演示数据</button>
+            </div>
+        </header>
+
+        <nav class="nav">
+            <a href="../index.html">总控首页</a>
+            <a href="../pages/01_context.html">情境导入</a>
+            <a class="active" href="../pages/02_data.html">数据研判</a>
+            <a href="../pages/03_plan.html">方案研学</a>
+            <a href="../pages/04_round1.html">首次入户</a>
+            <a href="../pages/05_coach.html">示范纠偏</a>
+            <a href="../pages/06_round2.html">二次演练</a>
+            <a href="../pages/07_eval_basis.html">评价依据</a>
+            <a href="../pages/08_growth.html">学习增值</a>
+            <a href="../pages/09_task.html">学生任务单</a>
+            <a href="../pages/10_script.html">教师串词</a>
+        </nav>
+
+        <main class="main">
+            <section class="side-right">
+                <section class="card">
+                    <div class="card-head">
+                        <div>
+                            <h2 class="card-title">物联网数据研判</h2>
+                            <div class="card-desc">按“先查数据、再找证据、后下判断”的顺序展开。</div>
+                        </div>
+                        <button class="btn primary" onclick="mark('data');reveal('data2');reveal('data3')">完成数据研判</button>
+                    </div>
+                    <div class="card-body">
+                        <table class="table">
+                            <thead>
+                            <tr>
+                                <th>数据源</th>
+                                <th>学生需要发现</th>
+                                <th>可能指向</th>
+                            </tr>
+                            </thead>
+                            <tbody>
+                            <tr>
+                                <td>智能床垫</td>
+                                <td>凌晨2点前后多次离床，且持续时间延长。</td>
+                                <td>夜间空间迷失与走失风险。</td>
+                            </tr>
+                            <tr id="data2" class="reveal">
+                                <td>呼吸体动</td>
+                                <td>离床前10分钟体动和呼吸波动明显。</td>
+                                <td>可能由惊醒、焦虑、幻觉或不安引发。</td>
+                            </tr>
+                            <tr id="data3" class="reveal">
+                                <td>呼叫响应</td>
+                                <td>家属响应从30秒延长到15分钟。</td>
+                                <td>不是“不孝顺”，而是照护者倦怠。</td>
+                            </tr>
+                            </tbody>
+                        </table>
+                        <div class="footer">
+                            <span class="pill amber light">结论不能直接给，必须由学生查询后出现</span>
+                            <a class="btn dark" href="03_plan.html">进入方案研学</a>
+                        </div>
+                    </div>
+                </section>
+
+                <aside class="card">
+                    <div class="card-head">
+                        <div>
+                            <h2 class="card-title">课堂追问</h2>
+                            <div class="card-desc">引导学生从老人问题看见家庭系统。</div>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="step-list">
+                            <div class="step">
+                                <div class="step-no">问</div>
+                                <div>
+                                    <b>张奶奶夜间离床只是起夜吗？</b>
+                                    <p>引导学生解释体动波动背后的不安与迷失。</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-no">问</div>
+                                <div>
+                                    <b>女儿响应慢是不负责吗？</b>
+                                    <p>引导学生识别长期照护压力和心理崩溃边缘。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+            </section>
+        </main>
+    </div>
+</div>
+
+<div class="toast"></div>
+<script src="../assets/app.js"></script>
+</body>
+</html>
